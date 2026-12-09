@@ -50,6 +50,9 @@ An independent Spring Boot starter for durable event acceptance and recoverable 
 
 An end-to-end workflow for reconciling bank statements, invoices and ledger extracts with exact-decimal rules, evidence-backed exceptions, independent approvals and auditable simulated accounting.
 
+<p align="center"><a href="https://github.com/ParthDhote54/ReconGuard-AI/blob/main/docs/media/01-reconciliation-workspace.png"><img src="https://raw.githubusercontent.com/ParthDhote54/ReconGuard-AI/main/docs/media/01-reconciliation-workspace.png" alt="ReconGuard AI product workspace showing matched payments, review items, discrepancies and approval status" width="820"></a></p>
+<p align="center"><em>Product preview · Reconciliation workspace using synthetic financial records</em></p>
+
 `Java 21` · `Spring Boot` · `FastAPI` · `React` · `PostgreSQL` · `pgvector` · `Docker`
 
 | Engineering validation | Result |
@@ -61,6 +64,9 @@ An end-to-end workflow for reconciling bank statements, invoices and ledger extr
 - Corrected XLSX precision loss, premature reversal balance release and duplicate invoice matching after settlement.
 - Enforced tenant isolation, independent approval, version checks and receipt-verified compensating reversals.
 - Validated lost-acknowledgement recovery and database restore using row counts and digests.
+
+<p align="center"><a href="https://github.com/ParthDhote54/ReconGuard-AI/blob/main/docs/media/06-system-architecture.png"><img src="https://raw.githubusercontent.com/ParthDhote54/ReconGuard-AI/main/docs/media/06-system-architecture.png" alt="ReconGuard AI system architecture showing React, Spring Boot, FastAPI, accounting simulator and two logical PostgreSQL databases" width="820"></a></p>
+<p align="center"><em>System architecture · Financial authority, transaction boundaries and simulated posting flow</em></p>
 
 [Repository](https://github.com/ParthDhote54/ReconGuard-AI) · [59-second demo](https://github.com/ParthDhote54/ReconGuard-AI/blob/main/docs/media/reconguard-demo.mp4) · [Engineering case study](https://github.com/ParthDhote54/ReconGuard-AI/blob/main/docs/ReconGuard_AI_Engineering_Overview.pdf)
 
