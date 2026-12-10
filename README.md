@@ -116,9 +116,9 @@ A finance copilot combining deterministic monetary calculations with LLM tool ca
 
 `Java` · `Spring Boot` · `Spring Security` · `Spring Data JPA` · `PostgreSQL`
 
-- **12.2× faster report queries** (48.6 ms → 4.0 ms) on a 100,000-transaction benchmark using indexed date ranges.
-- **18 protected REST endpoints** with session authentication, user-scoped queries and IDOR prevention.
-- **36 automated tests** spanning API, persistence and service-layer authorization and validation.
+- **23.8× monthly and 3.9× yearly SQL speedup** in a hosted PostgreSQL 16 benchmark on 100,000 synthetic transactions; aggregate equivalence verified.
+- **REST endpoints** with session authentication, user-scoped queries and IDOR prevention.
+- **67 automated tests passed** in hosted Maven CI, with zero failures, errors or skips. [Validation run](https://github.com/ParthDhote54/personal-finance-manager/actions/runs/48491856766).
 - Reduced duplicated default category rows by **99.9%** in a 1,000-user comparison.
 
 [Backend](https://github.com/ParthDhote54/personal-finance-manager) · [Frontend](https://github.com/ParthDhote54/personal-finance-manager-frontend)
